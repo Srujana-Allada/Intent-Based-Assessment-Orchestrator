@@ -2,34 +2,60 @@
 
 ## Project Overview
 
-The **Intent-Based Assessment Orchestrator** is a Python-based web application built using Streamlit. It helps users generate a topic-specific assessment by entering a request in natural language.
+The **Intent-Based Assessment Orchestrator** is a Python-based web application developed using Streamlit. It helps users generate technical assessments by entering requests in natural language.
 
-The application identifies the requested programming or technical topic, difficulty level, and number of questions. It then filters the available question dataset and displays matching assessment questions.
+The application extracts the requested technical topic, difficulty level, and number of questions using rule-based intent processing. It then filters a question dataset stored in a CSV file and displays questions that match the user's requirements.
 
-This version uses rule-based intent extraction and a CSV dataset. It does not require OpenAI API calls or paid API credits.
+This project uses a rule-based approach instead of an external AI API, so it can generate assessments without requiring paid OpenAI API credits.
+
+## GitHub Repository
+
+[https://github.com/Srujana-Allada/Intent-Based-Assessment-Orchestrator]
+(https://github.com/Srujana-Allada/Intent-Based-Assessment-Orchestrator)
 
 ## Features
 
-- **Natural-language input:** Enter an assessment request in simple language.
-- **Topic detection:** Supports topics configured in the application, such as Python, Java, JavaScript, React, SQL, HTML, CSS, C++, C#, Data Structures, Machine Learning, Operating Systems, and DBMS.
-- **Difficulty detection:** Select Easy, Medium, or Hard through the request.
-- **Question count extraction:** Specify how many questions you need.
-- **Dataset filtering:** Retrieves questions that match the requested topic and difficulty.
-- **Assessment preview:** Displays the generated set of questions in the web interface.
-- **CSV download:** Download the generated assessment for later use.
-- **No paid API dependency:** Uses local rule-based processing instead of calling an external AI API.
+- **Natural-Language Input:** Users can describe the assessment they need in a simple text prompt.
+- **Topic Detection:** Identifies supported technical topics from the user's request.
+- **Difficulty Detection:** Extracts the requested difficulty level, such as Easy, Medium, or Hard.
+- **Question Count Extraction:** Identifies the number of questions requested.
+- **Dataset-Based Filtering:** Retrieves questions that match the detected topic and difficulty.
+- **Assessment Display:** Presents the selected questions through an interactive Streamlit interface.
+- **CSV Export:** Allows users to download the generated assessment as a CSV file.
+- **No Paid API Required:** Uses rule-based processing without making external AI API calls.
 
 ## Technologies Used
 
 - Python
 - Streamlit
 - Pandas
-- CSV dataset
+- CSV
+- Git and GitHub
+
+## Supported Topics
+
+The application is configured to support topics including:
+
+- Python
+- Java
+- JavaScript
+- React
+- SQL
+- HTML
+- CSS
+- C++
+- C#
+- Data Structures
+- Machine Learning
+- Operating Systems
+- Database Management Systems (DBMS)
+
+The exact topics available depend on the topic aliases configured in `app.py`.
 
 ## Project Structure
 
 ```text
-HackerRank_Project/
+Intent-Based-Assessment-Orchestrator/
 ├── app.py
 ├── question.csv
 ├── README.md
@@ -38,78 +64,74 @@ HackerRank_Project/
     └── config.toml
 ```
 
-The `.venv/` virtual environment is created locally and is not included in the Git repository. Secret files such as `secrets.toml` must not be committed.
+**Note:** The `.venv/` virtual environment and `.streamlit/secrets.toml` file are excluded from the Git repository. The virtual environment is maintained locally, and secret credentials must not be committed.
 
 ## Installation and Setup
 
-### 1. Clone the repository
+### Prerequisites
+
+- Python installed on your computer
+- Git installed on your computer
+- A web browser
+
+### 1. Clone the Repository
+
+Open a terminal and run:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd HackerRank_Project
+git clone https://github.com/Srujana-Allada/Intent-Based-Assessment-Orchestrator.git
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with the actual URL of your GitHub repository.
-
-### 2. Create a virtual environment
+Navigate to the project directory:
 
 ```bash
+cd Intent-Based-Assessment-Orchestrator
+```
+
+### 2. Create a Virtual Environment
+
+On Windows, run:
+
+```powershell
 python -m venv .venv
 ```
 
-### 3. Activate the virtual environment
-
-On Windows PowerShell:
+### 3. Activate the Virtual Environment
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 4. Install dependencies
+If PowerShell activation is restricted, you can use the virtual environment's Python executable directly in the following steps.
 
-```bash
+### 4. Install Dependencies
+
+```powershell
 python -m pip install streamlit pandas
 ```
 
-### 5. Run the application
+### 5. Run the Application
 
-```bash
+```powershell
 python -m streamlit run app.py
 ```
 
-Streamlit will provide a local URL, usually `http://localhost:8501`, where you can access the application.
+Streamlit will display a local URL, usually:
 
-## Dataset
+```text
+http://localhost:8501
+```
 
-The application uses `question.csv` to store the assessment questions. Keep the dataset in the project root directory and preserve the column names and format expected by `app.py`.
+Open that URL in your browser to use the application.
 
-## How to Use
+If you are using an existing virtual environment on Windows, you can also launch the app directly with:
 
-1. Open the application in your browser.
-2. Enter a request specifying the topic, difficulty level, and number of questions.
-3. Submit the request.
-4. Review the questions that match your requirements.
-5. Download the assessment as a CSV file if needed.
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app.py
+```
 
-## Benefits
+## How to Use the Application
 
-- Reduces manual effort in preparing assessments.
-- Helps organize questions by technical topic and difficulty.
-- Provides a simple interface for generating question sets.
-- Supports exporting assessments for reuse.
-- Runs without paid external AI API calls.
-
-## Limitations
-
-The application uses rule-based text processing and the questions available in the CSV dataset. It does not have the flexible understanding of a full language model, and results depend on the configured topic aliases, supported difficulty keywords, dataset contents, and expected input format.
-
-## Future Enhancements
-
-- Add more topics and questions.
-- Improve natural-language intent detection.
-- Add assessment history and additional export formats.
-- Introduce user authentication and assessment management.
-
-## License
-
-This project is intended for educational and demonstration purposes.
+1. Start the application using the Streamlit command.
+2. Open the local URL in your browser.
+3. Enter a request specifying the technical topic, difficulty,

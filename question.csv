@@ -1,0 +1,101 @@
+ID,Question_Name,Topic,Difficulty,Estimated_Time,Question_Text,Proctoring_Rule
+1,Reverse String,Python,Easy,10,Reverse a given string without using built-in reverse functions.,No-Camera
+2,Sum of Array,Python,Easy,15,Calculate the sum of all integers in a list.,No-Camera
+3,Fibonacci Iterative,Python,Easy,15,Generate the first N Fibonacci numbers iteratively.,No-Camera
+4,Palindrome Check,Python,Easy,15,Check if a string is a palindrome.,No-Camera
+5,List Deduplication,Python,Easy,20,Remove duplicate elements from a list.,No-Camera
+6,Word Frequency,Python,Medium,25,Count word frequency in a paragraph and return top 3 words.,No-Camera
+7,File Line Counter,Python,Medium,30,"Count number of lines, words, and characters in a file.",No-Camera
+8,JSON Parser,Python,Medium,30,Parse JSON data and extract nested fields.,No-Camera
+9,API Data Fetch,Python,Medium,35,Fetch and process data from a REST API.,Camera
+10,Exception Handling,Python,Medium,25,Implement custom exception handling for invalid input.,No-Camera
+11,Multithreading,Python,Hard,40,Process multiple tasks concurrently using threads.,Camera
+12,Async IO,Python,Hard,45,Use async/await for non-blocking IO operations.,Camera
+13,Data Pipeline,Python,Hard,45,Build a simple ETL pipeline for CSV data.,Camera
+14,Cache Implementation,Python,Hard,40,Implement an LRU cache.,Camera
+15,Log Analyzer,Python,Hard,45,Analyze log files and detect anomalies.,Camera
+16,Hello World,Java,Easy,10,Write a basic Java program that prints Hello World.,No-Camera
+17,Even Odd Check,Java,Easy,15,Check if a number is even or odd.,No-Camera
+18,Factorial,Java,Easy,15,Compute factorial of a number using loops.,No-Camera
+19,Array Max Element,Java,Easy,15,Find the largest element in an array.,No-Camera
+20,String Length,Java,Easy,10,Calculate length of a string without using length().,No-Camera
+21,Palindrome Program,Java,Medium,25,Check if a string is a palindrome using loops.,No-Camera
+22,Sorting Objects,Java,Medium,30,Sort a list of objects using Comparator.,No-Camera
+23,File Reader,Java,Medium,30,Read and process data from a text file.,No-Camera
+24,Custom Exception,Java,Medium,25,Create and use a custom exception.,No-Camera
+25,HashMap Frequency,Java,Medium,25,Count element frequency using HashMap.,No-Camera
+26,Multithreading Basics,Java,Hard,40,Create and manage multiple threads.,Camera
+27,Thread Safety,Java,Hard,45,Design a thread-safe counter.,Camera
+28,LRU Cache,Java,Hard,45,Implement LRU cache with O(1) access.,Camera
+29,JVM Memory,Java,Hard,40,Explain and demonstrate JVM memory areas.,Camera
+30,Design Pattern,Java,Hard,45,Implement Singleton or Factory pattern.,Camera
+31,Select All,SQL,Easy,10,Retrieve all records from a table.,No-Camera
+32,WHERE Clause,SQL,Easy,15,Filter records using WHERE conditions.,No-Camera
+33,ORDER BY,SQL,Easy,15,Sort query results using ORDER BY.,No-Camera
+34,COUNT Function,SQL,Easy,15,Count rows using aggregate functions.,No-Camera
+35,DISTINCT Query,SQL,Easy,15,Retrieve unique values from a column.,No-Camera
+36,GROUP BY,SQL,Medium,25,Group data and calculate totals.,No-Camera
+37,INNER JOIN,SQL,Medium,30,Combine two tables using INNER JOIN.,No-Camera
+38,Subqueries,SQL,Medium,30,Use subqueries to filter results.,No-Camera
+39,CASE Statement,SQL,Medium,25,Use CASE to implement conditional logic.,No-Camera
+40,Index Usage,SQL,Medium,30,Explain and use indexes for performance.,No-Camera
+41,Window Functions,SQL,Hard,40,Rank rows using window functions.,Camera
+42,Query Optimization,SQL,Hard,45,Optimize a slow-running query.,Camera
+43,Stored Procedure,SQL,Hard,40,Create and execute stored procedures.,Camera
+44,Transaction Handling,SQL,Hard,45,Implement transactions with rollback.,Camera
+45,Database Design,SQL,Hard,45,Design a normalized database schema.,Camera
+46,React Hello World,React,Easy,10,Create a simple React component.,No-Camera
+47,JSX Usage,React,Easy,15,Use JSX to render dynamic content.,No-Camera
+48,Props Passing,React,Easy,15,Pass data between components using props.,No-Camera
+49,useState Hook,React,Easy,15,Manage state using useState.,No-Camera
+50,Button Counter,React,Easy,15,Build a counter with increment button.,No-Camera
+51,Controlled Form,React,Medium,30,Create a controlled form with validation.,No-Camera
+52,useEffect Hook,React,Medium,30,Fetch data using useEffect.,No-Camera
+53,Conditional Rendering,React,Medium,25,Render components conditionally.,No-Camera
+54,List Rendering,React,Medium,25,Render dynamic lists from data.,No-Camera
+55,API Integration,React,Medium,35,Consume REST API and display results.,No-Camera
+56,Context API,React,Hard,40,Manage global state with Context API.,Camera
+57,Custom Hook,React,Hard,40,Build a reusable custom hook.,Camera
+58,Performance Optimization,React,Hard,45,Optimize component re-rendering.,Camera
+59,Authentication Flow,React,Hard,45,Implement basic authentication flow.,Camera
+60,Redux Integration,React,Hard,45,Integrate Redux for state management.,Camera
+61,Prime Number Check,Python,Easy,15,Check if a number is prime.,No-Camera
+62,Merge Lists,Python,Easy,15,Merge two sorted lists.,No-Camera
+63,CSV Reader,Python,Medium,30,Read and process CSV files.,No-Camera
+64,Regex Validation,Python,Medium,25,Validate email using regex.,No-Camera
+65,Scheduler,Python,Hard,45,Build a simple task scheduler.,Camera
+66,Inheritance Demo,Java,Easy,20,Demonstrate inheritance with example.,No-Camera
+67,Interface Usage,Java,Medium,25,Implement interfaces in Java.,No-Camera
+68,Stream API,Java,Medium,30,Process collections using Stream API.,No-Camera
+69,Deadlock Example,Java,Hard,40,Demonstrate and resolve deadlock.,Camera
+70,Microservice Design,Java,Hard,45,Design a basic microservice.,Camera
+71,SQL Constraints,SQL,Easy,15,Define primary and foreign keys.,No-Camera
+72,LEFT JOIN,SQL,Medium,30,Retrieve unmatched records using LEFT JOIN.,No-Camera
+73,CTE Usage,SQL,Hard,40,Write queries using CTEs.,Camera
+74,Pagination Query,SQL,Medium,30,Implement pagination using LIMIT/OFFSET.,No-Camera
+75,Data Cleanup,SQL,Medium,25,Identify and remove duplicate records.,No-Camera
+76,React Routing,React,Medium,30,Implement routing using React Router.,No-Camera
+77,Error Boundary,React,Hard,40,Handle runtime errors with Error Boundaries.,Camera
+78,Lazy Loading,React,Hard,40,Implement lazy loading for components.,Camera
+79,Unit Testing,React,Medium,35,Write unit tests for components.,No-Camera
+80,Form Wizard,React,Hard,45,Build a multi-step form wizard.,Camera
+81,Password Strength,Python,Medium,25,Validate password strength rules.,No-Camera
+82,Queue Implementation,Python,Medium,30,Implement a queue using lists.,No-Camera
+83,Graph Traversal,Python,Hard,45,Implement BFS or DFS traversal.,Camera
+84,Banking System,Java,Medium,35,Simulate a banking system using OOP.,No-Camera
+85,Rate Limiter,Java,Hard,45,Implement an API rate limiter.,Camera
+86,SQL Audit Log,SQL,Hard,45,Design an audit logging mechanism.,Camera
+87,Time Series Query,SQL,Medium,35,Query time-series sales data.,No-Camera
+88,React Dashboard,React,Medium,35,Build a simple analytics dashboard.,No-Camera
+89,Dark Mode,React,Medium,30,Implement dark mode toggle.,No-Camera
+90,Accessibility,React,Easy,20,Improve accessibility using ARIA labels.,No-Camera
+91,Data Validator,Python,Easy,15,Validate numeric and string inputs.,No-Camera
+92,Config Loader,Python,Medium,30,Load configurations from env files.,No-Camera
+93,Chat Server,Python,Hard,45,Build a socket-based chat server.,Camera
+94,Java Logger,Java,Medium,30,Implement logging using Log4j.,No-Camera
+95,SQL Backup Strategy,SQL,Hard,45,Design a database backup strategy.,Camera
+96,React Search,React,Easy,20,Build a search filter for a list.,No-Camera
+97,React Pagination,React,Medium,30,Implement pagination in UI.,No-Camera
+98,Data Masking,SQL,Medium,35,Mask sensitive data in queries.,No-Camera
+99,Python Decorators,Python,Hard,40,Create and use function decorators.,Camera
+100,System Monitor,Python,Hard,45,Monitor CPU and memory usage.,Camera
